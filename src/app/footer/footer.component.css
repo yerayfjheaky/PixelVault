@@ -1,0 +1,94 @@
+.footer {
+  display: flex;
+  justify-content: space-between; /* Espaciado uniforme entre columnas */
+  align-items: flex-start;       /* Alinea las columnas al inicio verticalmente */
+  background-color: #FBB034;        /* Fondo del footer */
+  color: #242424;                  /* Color del texto */
+  padding: 20px;                 /* Espaciado interno */
+}
+
+.footer-column {
+  flex: 1;                       /* Todas las columnas tienen el mismo ancho */
+  margin: 0 10px;                /* Separación horizontal entre columnas */
+}
+
+.footer-column p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer-column ul {
+  list-style: none;              /* Quita viñetas de la lista */
+  padding: 0;                    /* Elimina el padding de la lista */
+}
+
+.footer-column ul li {
+  margin-bottom: 5px;
+}
+
+.footer-column form {
+  display: flex;
+  flex-direction: column;        /* Organiza elementos del formulario en columna */
+}
+
+.footer-column form input,
+.footer-column form button {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.footer-column form input {
+  background-color: #444;
+  color: white;
+}
+
+.footer-column form button {
+  background-color: #555;
+  color: white;
+  cursor: pointer;
+}
+
+.fa-facebook, .fa-instagram, .fa-twitter{
+  text-align: center;
+  font-size: 25px;
+  color: black;
+  margin: 5px;
+  border-radius: 50%;
+  padding: 15px;
+  box-shadow: 0px 5px 10px rgb(0, 0, 0, .35);
+  transition: .3s ease;
+}
+
+.footer-column form button:hover {
+  background-color: #777;       /* Cambia de color al pasar el ratón */
+}
+
+.fa-facebook:hover{
+  background-color: blue;
+  color: white;
+  box-shadow: 0 0 15px blue,
+              0 0 45px blue,
+              0 0 75px blue,
+              0 0 115px blue,
+}
+
+.fa-twitter:hover{
+  background-color: blueviolet;
+  color: white;
+  box-shadow: 0 0 15px blueviolet,
+              0 0 45px blueviolet,
+              0 0 75px blueviolet,
+              0 0 115px blueviolet,
+}
+
+.fa-instagram:hover{
+  background-color: orangered;
+  color: white;
+  box-shadow: 0 0 15px orangered,
+              0 0 45px orangered,
+              0 0 75px orangered,
+              0 0 115px orangered,
+}
+@media (max-width: 700px) { .footer { flex-direction: column; gap: 20px; } }

@@ -1,0 +1,49 @@
+/* Estilo para el componente de Contacto */
+.contacto-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #2d81ff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contacto-container h2 {
+  font-size: 2rem;
+  color: #fec601;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contacto-container label {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.contacto-container input,
+.contacto-container textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contacto-container button {
+  background-color: #2d81ff; /* Azul eléctrico */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contacto-container button:hover {
+  background-color: #fec601; /* Amarillo vibrante */
+}
+
+.contacto-container { width: calc(100% - 32px); background-color: #2069d1; color: white; }
+.contacto-container button { background: #fec601; color: #242424; }
+.contacto-container button:hover { background: #fbb034; }

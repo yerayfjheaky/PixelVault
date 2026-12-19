@@ -1,0 +1,100 @@
+.inicio {
+  text-align: center;
+  margin-top: 40px;
+  padding: 18px 16px 16px;
+  background-color: #FBB034;
+}
+.inicio h1 {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 700;
+  color: #164a9c;
+  margin-bottom: 6px;
+}
+.inicio p {
+  color: #242424;
+  font-size: 1.15rem;
+  margin-bottom: 0;
+}
+.inicio .demo-note {
+  font-size: .85rem;
+  margin-top: 4px;
+}
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  background-color: #4B9CD3;
+  padding: 12px 0;
+}
+.carousel-images {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+}
+.game-card {
+  flex: 0 0 250px;
+  width: 250px;
+  padding: 0 8px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.game-cover {
+  aspect-ratio: 2 / 3;
+  background-image: url('/assets/original-game-art.png');
+  background-size: 300% auto;
+  background-repeat: no-repeat;
+  background-color: #14213d;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  overflow: hidden;
+}
+.game-cover.aster { background-position: 0% 12.5%; }
+.game-cover.frostline { background-position: 50% 12.5%; }
+.game-cover.rift { background-position: 100% 12.5%; }
+.game-cover.ironwood { background-position: 0% 87.5%; }
+.game-cover.solar { background-position: 50% 87.5%; }
+.cover-title {
+  color: white;
+  font-weight: 800;
+  font-size: 1.7rem;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  line-height: 1.1;
+  text-shadow: 0 2px 6px #000;
+  width: 100%;
+  padding: 36px 10px 20px;
+  background: linear-gradient(transparent, rgba(0,0,0,.92));
+}
+.game-details {
+  border-radius: 0 0 8px 8px;
+  padding: 14px 10px;
+  background: #e8f0f9;
+  color: #182b46;
+}
+.game-details h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+.game-details p {
+  font-size: .85rem;
+  margin: 4px 0 8px;
+  color: #475569;
+}
+.game-details strong { font-size: 1.15rem; }
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-1250px); }
+}
+.carousel:hover .carousel-images,
+.carousel:focus-within .carousel-images {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce), (hover: none) {
+  .carousel-images { animation: none; margin-inline: auto; }
+  .carousel { overflow-x: auto; }
+  .game-card[aria-hidden="true"] { display: none; }
+}

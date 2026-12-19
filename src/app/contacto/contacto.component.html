@@ -1,0 +1,49 @@
+<div class="contacto-container">
+    <h2>Contáctanos</h2>
+    <p>Formulario de demostración: no se envían mensajes.</p>
+    <form #contactForm="ngForm" (ngSubmit)="enviarFormulario(contactForm)">
+      <!-- Campo Nombre -->
+      <div>
+        <label for="nombre">Nombre:</label>
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          [(ngModel)]="formData.nombre"
+          required
+        />
+      </div>
+
+      <!-- Campo Correo -->
+      <div>
+        <label for="correo">Correo Electrónico:</label>
+        <input
+          type="email"
+          email
+          id="correo"
+          name="correo"
+          [(ngModel)]="formData.correo"
+          required
+        />
+      </div>
+
+      <!-- Campo Mensaje -->
+      <div>
+        <label for="mensaje">Mensaje:</label>
+        <textarea
+          id="mensaje"
+          name="mensaje"
+          [(ngModel)]="formData.mensaje"
+          required
+        ></textarea>
+      </div>
+
+      <!-- Botón Enviar -->
+      <button type="submit">Enviar</button>
+    <p role="status" aria-live="polite">{{ feedback }}</p>
+    </form>
+  </div>
+  
+  
+  
+

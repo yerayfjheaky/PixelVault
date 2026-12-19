@@ -1,0 +1,24 @@
+<div class="inicio">
+  <h1>Bienvenidos a PixelVault</h1>
+  <p>Descubre nuestra selección de videojuegos ficticios.</p>
+  <p class="demo-note">Catálogo de demostración · Precios ilustrativos</p>
+</div>
+
+<section class="carousel" tabindex="0" aria-label="Carrusel de videojuegos ficticios">
+  <div class="carousel-images">
+    @for (copy of [0, 1, 2]; track copy) {
+      @for (game of games; track game.cover) {
+        <article class="game-card" [attr.aria-hidden]="copy > 0 ? 'true' : null">
+          <div [class]="'game-cover ' + game.cover" aria-hidden="true">
+            <span class="cover-title">{{ game.title }}</span>
+          </div>
+          <div class="game-details">
+            <h2>{{ game.title }}</h2>
+            <p>{{ game.genre }}</p>
+            <strong>{{ game.price }}</strong>
+          </div>
+        </article>
+      }
+    }
+  </div>
+</section>
