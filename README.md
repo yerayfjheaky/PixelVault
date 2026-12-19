@@ -2,6 +2,8 @@
 
 A Spanish-language video game storefront prototype developed by **Yeray Fernández** as an individual academic project.
 
+[**Try the live demo**](https://yerayfjheaky.github.io/PixelVault/)
+
 ## Overview
 
 PixelVault explores the fundamentals of frontend development using Angular. The home page presents a continuously scrolling showcase of fictional video games, while a separate contact page demonstrates template-driven form validation. It is an academic prototype, not an operating online shop.
