@@ -41,7 +41,7 @@
 }
 .game-cover {
   aspect-ratio: 2 / 3;
-  background-image: url('/assets/original-game-art.png');
+  background-image: url('../../assets/original-game-art.png');
   background-size: 300% auto;
   background-repeat: no-repeat;
   background-color: #14213d;
